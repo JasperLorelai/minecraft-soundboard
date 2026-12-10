@@ -39,6 +39,7 @@ function toTitleCase(string) {
             const lastIndex = paths.length - 1;
             paths.reduce(({config, previous}, path, index) => {
                 if (index === lastIndex) {
+                    // This is a sound removed in 26.4.
                     if (path !== "intentionally_empty") {
                         config.sounds.push(path);
                     }
